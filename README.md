@@ -1,6 +1,14 @@
-# Welcome to your Expo app 👋
+# Cryptocurrency Exchange UI - React Native
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is a cryptocurrency exchange interface built with React Native, TypeScript, and Expo. The app features a modern dark theme with purple gradient effects.
+
+## Download and Install
+
+Download the Android APK and install on your device:
+
+**[Download Android App](https://expo.dev/accounts/matlhape/projects/Reect-Native-UI-Challenge-Tsk1/builds/dd832cf0-a6e0-4ac7-ba4f-b7a608e90023)**
+
+Or scan the QR code from the build page to install directly on your Android device.
 
 ## Get started
 
