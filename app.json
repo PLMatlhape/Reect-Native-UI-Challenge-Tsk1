@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Reect-Native-UI-Challenge-Tsk1",
+    "slug": "Reect-Native-UI-Challenge-Tsk1",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/Ethe-icon.png",
+    "scheme": "reectnativeuichallengetsk1",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.matlhape.ReectNativeUIChallengeTsk1"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/Ethe-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "image": "./assets/images/Ethe-icon.png",
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "9314114a-986d-48be-b219-363cde556c22"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/9314114a-986d-48be-b219-363cde556c22"
+    }
+  }
+}
